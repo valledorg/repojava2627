@@ -50,6 +50,5 @@ public class PetShop {
 	public String toString() {
 		return "PetShop [sNombre=" + sNombre + ", sDireccion=" + sDireccion + ", cliente=" + cliente + "]";
 	}
-	
 
 }

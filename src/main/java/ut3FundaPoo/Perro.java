@@ -17,7 +17,7 @@ public class Perro {
 		this.sRaza = sRaza;
 	}
  
-	// metodo ladrar
+	// metodo hacer ruido
 	
 	public void hacerRuido() {
 		System.out.println(sNombre + " dice: Guau guau!");
