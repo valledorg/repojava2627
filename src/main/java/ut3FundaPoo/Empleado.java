@@ -1,7 +1,7 @@
 package ut3FundaPoo;
 
 public class Empleado {
-	
+
 	public int getCodEmpleado() {
 		return codEmpleado;
 	}
@@ -62,7 +62,7 @@ public class Empleado {
 	private String apellidos;
 	private String direccion;
 	private double salario;
-	
+
 	public Empleado(int codEmpleado, String nIF, String nombre, String apellidos, String direccion, double salario) {
 		super();
 		this.codEmpleado = codEmpleado;
@@ -84,7 +84,5 @@ public class Empleado {
 		apellidos = apellidos;
 		this.direccion = direccion;
 	}
-	
-	
 
 }

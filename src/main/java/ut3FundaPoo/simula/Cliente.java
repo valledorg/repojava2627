@@ -1,15 +1,16 @@
 package ut3FundaPoo.simula;
 
 public class Cliente {
+
 	private String nombre;
 	private String email;
 	private Videojuego videojuego;
-	
+
 	public Cliente(String nombre, String email) {
 		this.nombre = nombre;
 		this.email = email;
 	}
-	
+
 	public void comprarVideojuego(Videojuego videojuego) {
 		this.videojuego = videojuego;
 	}
