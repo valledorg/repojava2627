@@ -41,7 +41,5 @@ public class Centrocampista {
 		this.edad = edad;
 		this.numAsistencias = numAsistencias;
 	}
-	
-	
 
 }

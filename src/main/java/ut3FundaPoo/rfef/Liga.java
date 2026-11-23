@@ -54,38 +54,29 @@ public class Liga {
 		return "Liga [equipo1=" + equipo1 + ", equipo2=" + equipo2 + ", equipo3=" + equipo3 + ", equipo4=" + equipo4
 				+ "]";
 	}
-	
-	public void simularPartido() {
-		jugar(equipo1, equipo2);
-		jugar(equipo1, equipo3);
-		jugar(equipo1, equipo4);
-		jugar(equipo2, equipo3);
-		jugar(equipo2, equipo4);
-		jugar(equipo3, equipo4);
-	}
 
-	private void jugar(EquipoFutbol local, EquipoFutbol visitante) {
-		Random r = new Random();
-		int golesLocal = r.nextInt(5);      // de 0 a 4
-		int golesVisitante = r.nextInt(5);
+	public void simularPartido(EquipoFutbol equipoLocal, EquipoFutbol equipoVisitante) {
+		Random random = new Random();
+		int golesEquipo1 = random.nextInt(5); // Goles aleatorios entre 0 y 4
+		int golesEquipo2 = random.nextInt(5);
 
-		System.out.println(local.getNombreEquipo() + " " + golesLocal + " - "
-				+ golesVisitante + " " + visitante.getNombreEquipo());
+		System.out.println(equipoLocal.getNombreEquipo() + " " + golesEquipo1 + " - " + golesEquipo2 + " "
+				+ equipoVisitante.getNombreEquipo());
 
-		if (golesLocal > golesVisitante) {
-			local.setPuntos(local.getPuntos() + 3);
-		} else if (golesVisitante > golesLocal) {
-			visitante.setPuntos(visitante.getPuntos() + 3);
+		if (golesEquipo1 > golesEquipo2) {
+			equipoLocal.setPuntos(equipoLocal.getPuntos() + 3);
+		} else if (golesEquipo1 < golesEquipo2) {
+			equipoVisitante.setPuntos(equipoVisitante.getPuntos() + 3);
 		} else {
-			local.setPuntos(local.getPuntos() + 1);
-			visitante.setPuntos(visitante.getPuntos() + 1);
+			equipoLocal.setPuntos(equipoLocal.getPuntos() + 1);
+			equipoVisitante.setPuntos(equipoVisitante.getPuntos() + 1);
 		}
 	}
-	
+
 	public void listarPuntos() {
-		System.out.println(equipo1.getNombreEquipo() + ": " + equipo1.getPuntos() + " puntos");
-		System.out.println(equipo2.getNombreEquipo() + ": " + equipo2.getPuntos() + " puntos");
-		System.out.println(equipo3.getNombreEquipo() + ": " + equipo3.getPuntos() + " puntos");
-		System.out.println(equipo4.getNombreEquipo() + ": " + equipo4.getPuntos() + " puntos");
+		System.out.println(this.equipo1.getNombreEquipo() + " tiene: " + equipo1.getPuntos() + " puntos");
+		System.out.println(this.equipo2.getNombreEquipo() + " tiene: " + equipo2.getPuntos() + " puntos");
+		System.out.println(this.equipo3.getNombreEquipo() + " tiene: " + equipo3.getPuntos() + " puntos");
+		System.out.println(this.equipo4.getNombreEquipo() + " tiene: " + equipo4.getPuntos() + " puntos");
 	}
 }
