@@ -1,23 +1,20 @@
 package ut4Poo.geometria;
 
 public class Figura {
-	
-	// Modificador # (protected): accesible por Figura y sus subclases
-		protected double total = 0;
 
-		// Constructor por defecto
-		public Figura() {
-		}
+	// "protected" da acceso para que lo vean sólo clases hijas o descendientes
 
-		// Modificador + (public)
-		public void mostrarArea() {
-			System.out.println("El área calculada es: " + this.total);
-		}
+	protected double total = 0;
 
-		public void calcularArea() {
-			// Se deja vacío para que cada subclase implemente su propia fórmula
-		}
+	public void mostrarArea() {
+		// Imprimimos resultado. this.getClass() específica clase que es y this.total
+		// muestra resultado
 
+		System.out.println("El área calculada de " + this.getClass() + " es: " + this.total);
+	}
 
+	// Método que DEBEN implementar las subclases
 
-}//fin
+	public void calcularArea() {
+	}
+}

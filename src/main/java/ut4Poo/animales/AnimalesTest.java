@@ -1,13 +1,14 @@
 package ut4Poo.animales;
 
 public class AnimalesTest {
-	
+
 	public static void main(String[] args) {
-		Perro miPerro = new Perro("Idefix", 3);
+		Perro miPerro = new Perro("Junior", 5);
 		miPerro.saludar();
-		
-		Gato miGato = new Gato("Jinks", 4);
+
+		Gato miGato = new Gato("Lola", 4);
 		miGato.saludar();
+
 	}
 
 }

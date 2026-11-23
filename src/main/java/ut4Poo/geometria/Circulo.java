@@ -1,19 +1,17 @@
 package ut4Poo.geometria;
 
+//extends (para Circulo) recibe toda la información del padre (Figura)
+
 public class Circulo extends Figura {
 
-	// En el diagrama aparece como atributo privado (- PI : double)
-		private double PI = 3.1416;
-		private double radio;
+	private final static double PI = 3.1415;
+	private double radio;
 
-		// Constructor con visibilidad default (~)
-		Circulo(double paramRadio) {
-			super();
-			this.radio = paramRadio;
-		}
+	public Circulo(double paramRadio) {
+		this.radio = paramRadio;
+	}
 
-		public void calcularArea() {
-			this.total = this.PI * (this.radio * this.radio);
-		}
+	public void calcularArea() {
+		this.total = PI * radio * radio;
+	}
 }
-
