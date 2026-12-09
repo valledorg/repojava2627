@@ -33,5 +33,6 @@
 	</classpathentry>
 	<classpathentry kind="con" path="org.eclipse.jdt.USER_LIBRARY/piedraPapel"/>
 	<classpathentry kind="lib" path="C:/Users/diurno/Downloads/tema4game.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Usuario/Downloads/tema4game.jar"/>
 	<classpathentry kind="output" path="target/classes"/>
 </classpath>
