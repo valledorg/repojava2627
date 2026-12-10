@@ -19,7 +19,8 @@ public class ComparativaCostesMain {
 	public static final double COSTE_GASOLINA_LITRO = 1.58;
 
 	public static void main(String[] args) throws IOException {
-		List<Vehiculo> vehiculos = List.of(new FurgonetaElectrica("1234KLM", 220.0, false, 24.5),
+		List<Vehiculo> vehiculos = List.of(
+				new FurgonetaElectrica("1234KLM", 220.0, false, 24.5),
 				new FurgonetaElectrica("5678MNB", 180.0, true, 28.0),
 				new MotoRepartoGasolina("9012JKL", 190.0, false, 3.4),
 				new MotoRepartoGasolina("3456FGH", 240.0, true, 2.9));

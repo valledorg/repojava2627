@@ -28,7 +28,8 @@ public class FurgonetaElectrica extends Vehiculo {
 		validarRuta(km, precioUnidad);
 		return (km / 100.0) * kwhPor100Km * precioUnidad;
 	}
-
+	
+	@Override
 	public String toString() {
 		return "FurgonetaElectrica{" + "matricula='" + getMatricula() + '\'' + ", autonomiaKm=" + getAutonomiaKm()
 				+ ", enRuta=" + isEnRuta() + ", kwhPor100Km=" + kwhPor100Km + '}';

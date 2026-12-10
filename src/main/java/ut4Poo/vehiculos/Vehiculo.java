@@ -55,3 +55,4 @@ public abstract class Vehiculo {
 	public abstract void importeAlquiler(float tarifaDiaria, int dias);
 
 }
+ 
